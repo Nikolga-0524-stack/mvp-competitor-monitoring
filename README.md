@@ -2,8 +2,6 @@
 
 Десктопное приложение для анализа сайтов конкурентов через GigaChat API с OCR-распознаванием текста со скриншотов.
 
-![demo](screenshot.png) <!-- опционально -->
-
 ## Возможности
 - Распознавание текста со скриншотов через Tesseract OCR
 - Анализ дизайна и контента через GigaChat API
@@ -11,8 +9,6 @@
 - Удобный графический интерфейс на PyQt6
 
 ## Установка
-
-1. Клонируйте репозиторий:
+1. Установите зависимости:
    ```bash
-   git clone https://github.com/ваш-логин/competitor-analyzer.git
-   cd competitor-analyzer
+   pip install -r requirements.txt

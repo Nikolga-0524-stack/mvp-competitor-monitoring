@@ -1,0 +1,42 @@
+# Виртуальное окружение
+venv/
+.venv/
+env/
+ENV/
+
+# Секреты и ключи
+.env
+*.env
+secrets.json
+credentials.json
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Сборки PyInstaller (desktop-приложение)
+build/
+dist/
+*.spec
+*.exe
+
+# Локальные данные (скриншоты, история парсинга)
+data/
+!data/.gitkeep
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.temp

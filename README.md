@@ -12,3 +12,13 @@
 1. Установите зависимости:
    ```bash
    pip install -r requirements.txt
+   1. Клонируйте репозиторий
+2. Установите зависимости: \`pip install -r requirements.txt\`
+3. Установите Tesseract OCR
+4. Настройте \`.env\` из шаблона \`.env.example\`
+5. Запустите: \`python main.py\`
+
+## Требования
+- Python 3.8+
+- Tesseract OCR с поддержкой русского языка
+- Ключи GigaChat API"
